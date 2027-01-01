@@ -50,6 +50,16 @@ Os resultados são gravados em `dados/processadas/<classe>/`, com nome consisten
 
 ## Resultados
 
-O painel antes/depois (cinza → limiar → bordas) mostra os defeitos mais evidentes
-nas peças `def_front`, com contornos irregulares nas regiões de ranhura, enquanto as
-peças `ok_front` apresentam bordas suaves e contínuas.
+Base explorada: **8.648 imagens**. O pipeline foi executado no Google Colab e os
+painéis antes/depois (cinza → limiar → bordas) foram gerados para uma peça de cada
+classe:
+
+- Peça com defeito (`cast_def_0_0.jpeg`): `docs/painel_def_front.png` — contornos
+  irregulares e ranhuras evidentes nas bordas detectadas.
+- Peça sem defeito (`cast_ok_0_1018.jpeg`): `docs/painel_ok_front.png` — bordas
+  suaves e contínuas.
+
+## Links
+
+- Repositório: https://github.com/rafael291983-bot/mini-projeto-visao-computacional
+- Vídeo de apresentação: (link do Drive)
